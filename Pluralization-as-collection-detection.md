@@ -1,5 +1,3 @@
-# pluralization as collection detection
-
 Please note that using pluralization to detect collections has several drawbacks compared to the default detection process that uses the '+' symbol:
 - slower
 - false negatives / positives
