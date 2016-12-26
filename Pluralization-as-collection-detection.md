@@ -1,7 +1,7 @@
 Please note that using pluralization to detect collections has several drawbacks compared to the default detection process that uses the '+' symbol:
 - slower
 - false negatives / positives
-- internationalization
+- limited internationalization
 
 If you still want to use pluralization, you may use one of the following external library:
 
